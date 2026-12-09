@@ -22,4 +22,4 @@ Software engineer working across cloud infrastructure, backend systems, and AI i
 **AI:** LangGraph, RAG, FAISS, Gemini, PyTorch, Salesforce Agentforce
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/adyasha-mishra-3b6ba8193) · adyasham918@gmail.com
+[LinkedIn](https://www.linkedin.com/in/adyasha-mishra-3b6ba8193) · adyasham00@gmail.com
